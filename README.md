@@ -1,11 +1,13 @@
 # TightVNC 2.8.90 Download for Windows 10/11 — VNC Server and Viewer
 
+## Introduction
+
 TightVNC is a remote desktop package built around the RFB protocol, with its own Tight encoding that compresses screen updates harder than plain VNC. The Windows MSI installs two programs: a service-mode server that starts before login, and a viewer for connecting to it. Screen updates travel over TCP 5900 by default, and the server can serve the console session, a mirrored session or a separate virtual desktop.
 
 RFB is a thin protocol: the server sends framebuffer updates as rectangles, the client sends pointer and keyboard events back. Everything else — encoding, authentication, clipboard, file transfer — is negotiated at connect time. Tight encoding is the reason this fork exists: it applies zlib to the screen data and optionally JPEG to photographic regions, so a photo-heavy desktop costs far less bandwidth than with raw or hextile encoding. The trade-off is CPU time on both ends, which is why the encoding level and JPEG quality are adjustable per connection.
 
 <p align="center">
-  <a href="https://www.tightvnc.com/download.php">
+  <a href="https://www.tightvnc.com/download.php" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-TightVNC_2.8.90-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download TightVNC">
   </a>
 </p>
@@ -51,7 +53,7 @@ If the digests disagree, delete the MSI and download it again — never install 
 3. Set the access password and, if needed, a separate view-only password in the server properties.
 4. Silent install: `msiexec /i tightvnc-2.8.90-gdi-setup-64bit.msi /qn ADDLOCAL=Server,Viewer`.
 
-## What it does
+## Key Features
 
 - Server runs as a Windows service, so the desktop is reachable before anyone logs in
 - Tight encoding plus JPEG and zlib levels for slow links
