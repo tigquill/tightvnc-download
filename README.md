@@ -1,5 +1,7 @@
 # TightVNC 2.8.90 Download for Windows 10/11 — VNC Server and Viewer
 
+![version](https://img.shields.io/badge/version-2.8.90-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-2.4_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
 ## Introduction
 
 TightVNC is a remote desktop package built around the RFB protocol, with its own Tight encoding that compresses screen updates harder than plain VNC. The Windows MSI installs two programs: a service-mode server that starts before login, and a viewer for connecting to it. Screen updates travel over TCP 5900 by default, and the server can serve the console session, a mirrored session or a separate virtual desktop.
