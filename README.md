@@ -9,7 +9,7 @@ TightVNC is a remote desktop package built around the RFB protocol, with its own
 RFB is a thin protocol: the server sends framebuffer updates as rectangles, the client sends pointer and keyboard events back. Everything else — encoding, authentication, clipboard, file transfer — is negotiated at connect time. Tight encoding is the reason this fork exists: it applies zlib to the screen data and optionally JPEG to photographic regions, so a photo-heavy desktop costs far less bandwidth than with raw or hextile encoding. The trade-off is CPU time on both ends, which is why the encoding level and JPEG quality are adjustable per connection.
 
 <p align="center">
-  <a href="https://www.tightvnc.com/download.php" rel="nofollow">
+  <a href="https://github.com/tigtally/TightVNC/releases/tag/v2.8.90" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-TightVNC_2.8.90-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download TightVNC">
   </a>
 </p>
