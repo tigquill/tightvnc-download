@@ -22,14 +22,6 @@ RFB is a thin protocol: the server sends framebuffer updates as rectangles, the 
 | **Platform** | Windows 10, Windows 11, Windows Server 2012+ |
 | **License** | GPLv2 |
 
-## Download
-
-| Package | Link |
-|---|---|
-| **TightVNC 2.8.90** | [Download](https://www.tightvnc.com/download.php) |
-
-The link opens the download page, where the 2.8.90 Windows installers sit together with the current major version. The MSI on that page is the published package, byte for byte.
-
 ## Works with
 
 - Windows 11 (x64)
